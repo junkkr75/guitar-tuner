@@ -1,0 +1,24 @@
+{
+  "name": "Guitar Tuner",
+  "short_name": "Guitar Tuner",
+  "description": "Tune by microphone or by ear — standard, drop, open and custom tunings.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#141B33",
+  "theme_color": "#141B33",
+  "icons": [
+    {"src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+    {"src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ],
+  "screenshots": [
+    {"src": "/og-image.png", "sizes": "1200x630", "type": "image/png", "form_factor": "wide", "label": "Guitar Tuner — tune by microphone or by ear"}
+  ],
+  "categories": ["music", "utilities"],
+  "lang": "en",
+  "dir": "ltr"
+}
